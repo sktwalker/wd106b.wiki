@@ -1,1 +1,1 @@
-＊[1st class]{class 1}
+＊[class1](class1)
